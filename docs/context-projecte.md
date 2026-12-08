@@ -1,6 +1,6 @@
 # Context inicial del TFM
 
-Actualitzat el 3 de desembre de 2026.
+Actualitzat el 8 de desembre de 2026.
 
 ## Objectiu
 
@@ -55,6 +55,10 @@ La pestanya `COMPRAS` té 13 enllaços a productes d'Amazon. El subtotal del ful
 La placa facilitada per en Matias és una AZ-Delivery ESP32 Dev Kit C amb micro-USB i pont USB-sèrie CP2102. El paquet signat del controlador CP210x s'ha instal·lat al Windows de l'Ivan. Després de reconnectar la placa i canviar de port USB, Windows encara no detecta el pont ni assigna cap COM. La prova pendent és connectar-la amb un cable micro-USB amb transferència de dades confirmada. El firmware encara no s'ha modificat. [Foto de la placa](https://drive.google.com/file/d/1p82gttSdMlZmIfwzQahG6UhoKMgf44eW/view)
 
 Pins anotats per a la futura prova de la placa de botons i LED. Botons 1, 2 i 3 als GPIO 25, 26 i 27. Els apunts indiquen un LED vermell al GPIO 32, un verd al GPIO 0 i esmenten tant el vermell com el groc al GPIO 33. Cal confirmar l'assignació duplicada i la polaritat abans de programar la prova. El GPIO 0 intervé en l'arrencada de l'ESP32. [Mode d'arrencada d'Espressif](https://docs.espressif.com/projects/esptool/en/latest/esp32/advanced-topics/boot-mode-selection.html)
+
+### Prova de botons i LED · 8 de desembre de 2026
+
+Windows va detectar el pont CP210x al port COM3 i es va comprovar la sortida d'arrencada amb Tera Term a 115200 bauds. Es va desar localment una còpia del firmware original i es va carregar el [programa de prova](../Codigos/encendido_leds_con_botones_2026-12-08/encendido_leds_con_botones_2026-12-08.ino). L'Ivan va verificar els tres botons a la placa d'en Matias. El botó 1 (GPIO 25) encén el vermell (GPIO 32), el 2 (GPIO 26) encén el verd (GPIO 0) i el 3 (GPIO 27) encén el groc (GPIO 33). Cada LED s'apaga en deixar anar el botó. La càrrega del programa es va fer amb Tera Term desconnectat de COM3.
 
 ## Components i esquema preliminar
 
