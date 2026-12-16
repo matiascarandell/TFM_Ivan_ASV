@@ -1,6 +1,6 @@
 # Context inicial del TFM
 
-Actualitzat el 8 de desembre de 2026.
+Actualitzat el 16 de desembre de 2026.
 
 ## Objectiu
 
@@ -16,7 +16,31 @@ El ZIP del n3m0 i el directori files/ contenen 21 STL, els mateixos models que e
 
 Les notes locals prioritzen PETG, ABS i PLA, en aquest ordre. Holden documenta un primer casc imprès en PLA. Abans de llançar la tirada completa, convé confirmar el volum de la impressora, la variant de proa i l'ajust dels suports amb les peces reals.
 
+## Impressió de Dory amb PETG
+
+**La pròxima impressió és la secció 5**, la quarta peça del casc. La proa agrupa les seccions 1 i 2 en una sola peça. Després venen les seccions 3, 4 i 5. Segons l'Ivan, en Matias probablement ja ha imprès la secció 4. Cal confirmar-ho abans de repetir-la.
+
+La carpeta [docs/archivos impresos de Drive](https://drive.google.com/drive/folders/1iPHpeeY7DHM6KMLxc5Pz2iC5ndXumwDv) conté una còpia dels quatre fitxers locals de `cad/impressio/`. Per modificar els ajustos, obriu el projecte a Bambu Studio. Per imprimir amb els ajustos preparats, trieu el fitxer laminat `.gcode.3mf` de la P1S.
+
+| Secció | Projecte editable | Fitxer laminat per a la P1S | Temps estimat | PETG estimat |
+| --- | --- | --- | --- | --- |
+| 5 · pendent d'imprimir | [hull_5_PETG_P1S.3mf](https://drive.google.com/file/d/1OKfHJA48a9rjl0yiffs1yTuyHaH7CuIJ/view?usp=drivesdk) | [hull_5_PETG_P1S.gcode.3mf](https://drive.google.com/file/d/1FOIAaWFsCPVJDM_sWLwqdyYBb8xWlj-Z/view?usp=drivesdk) | 9 h 15 min | 249,23 g |
+| 4 · impressió per confirmar | [hull_4_PETG_P1S.3mf](https://drive.google.com/file/d/10BtdDd4wRAkp8kbK7VHiqRjYhpi6LO4U/view?usp=drivesdk) | [hull_4_PETG_P1S.gcode.3mf](https://drive.google.com/file/d/1dizL-D8FNG-YzbRlugkoQZ_GqdX2NYG_/view?usp=drivesdk) | 7 h 53 min | 213,67 g |
+
+Hem reconstruït el perfil a partir dels [ajustos que en Matias va documentar per a la proa i la secció 3](https://github.com/matiascarandell/TFM_Ivan_ASV/blob/22c9d1f980ccf37f16f9d1a2ed2a642335319cdb/docs/context-projecte.md#impressió-del-casc-amb-petg). No disposàvem dels projectes originals. En tornar a laminar la secció 3, Bambu Studio ha estimat 7 h 17 min i 202 g, com al registre d'en Matias.
+
+| Ajust | Valor dels fitxers de les seccions 4 i 5 |
+| --- | --- |
+| Impressora i placa | Bambu Lab P1S, broquet de 0,4 mm de flux estàndard, Textured PEI a 70 °C |
+| Filament | Generic PETG negre a 255 °C |
+| Procés i capes | `0.20mm Standard @BBL X1C`, 0,20 mm des de la primera capa, 5 capes superiors i 5 d'inferiors |
+| Parets i farciment | 6 perímetres amb Arachne, costura alineada i 15 % de farciment giroide |
+| Velocitat i ventilació | Paret exterior a 60 mm/s, interior a 120 mm/s i ventilador al 20–50 % |
+| Orientació i adhesió | Orientació original de l'STL, vora exterior de 8 mm i sense suports |
+
 ## Primera impressió de la proa amb PETG
+
+> Proposta inicial. Per imprimir el casc, feu servir el [perfil de Dory](#impressió-de-dory-amb-petg).
 
 Per imprimir una sola secció, feu servir `hull_1_from_front_orange.stl`. La variant `hull_1-2_from_front_orange.stl` combina les dues primeres seccions. Els valors següents són una proposta per a la primera prova amb broquet de 0,4 mm, pendent de confirmar a la impressora.
 
