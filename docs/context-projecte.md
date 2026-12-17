@@ -1,6 +1,6 @@
 # Context inicial del TFM
 
-Actualitzat el 16 de desembre de 2026.
+Actualitzat el 17 de desembre de 2026.
 
 ## Objectiu
 
@@ -18,14 +18,9 @@ Les notes locals prioritzen PETG, ABS i PLA, en aquest ordre. Holden documenta u
 
 ## Impressió de Dory amb PETG
 
-**La pròxima impressió és la secció 5**, la quarta peça del casc. La proa agrupa les seccions 1 i 2 en una sola peça. Després venen les seccions 3, 4 i 5. Segons l'Ivan, en Matias probablement ja ha imprès la secció 4. Cal confirmar-ho abans de repetir-la.
+L’[índex de projectes de Dory](../cad/README.md) enllaça els 20 fitxers de [docs/archivos impresos de Drive](https://drive.google.com/drive/folders/1iPHpeeY7DHM6KMLxc5Pz2iC5ndXumwDv). Inclou les seccions 4, 5 i 6 del casc i els 14 projectes de les tapes, les peces interiors, el timó, l’antena i el bressol. Hi trobareu els temps estimats, el consum i els suports de cada peça.
 
-La carpeta [docs/archivos impresos de Drive](https://drive.google.com/drive/folders/1iPHpeeY7DHM6KMLxc5Pz2iC5ndXumwDv) conté una còpia dels quatre fitxers locals de `cad/impressio/`. Per modificar els ajustos, obriu el projecte a Bambu Studio. Per imprimir amb els ajustos preparats, trieu el fitxer laminat `.gcode.3mf` de la P1S.
-
-| Secció | Projecte editable | Fitxer laminat per a la P1S | Temps estimat | PETG estimat |
-| --- | --- | --- | --- | --- |
-| 5 · pendent d'imprimir | [hull_5_PETG_P1S.3mf](https://drive.google.com/file/d/1OKfHJA48a9rjl0yiffs1yTuyHaH7CuIJ/view?usp=drivesdk) | [hull_5_PETG_P1S.gcode.3mf](https://drive.google.com/file/d/1FOIAaWFsCPVJDM_sWLwqdyYBb8xWlj-Z/view?usp=drivesdk) | 9 h 15 min | 249,23 g |
-| 4 · impressió per confirmar | [hull_4_PETG_P1S.3mf](https://drive.google.com/file/d/10BtdDd4wRAkp8kbK7VHiqRjYhpi6LO4U/view?usp=drivesdk) | [hull_4_PETG_P1S.gcode.3mf](https://drive.google.com/file/d/1dizL-D8FNG-YzbRlugkoQZ_GqdX2NYG_/view?usp=drivesdk) | 7 h 53 min | 213,67 g |
+Els projectes de les seccions 5 i 6 estan preparats. Segons l’Ivan, en Matias probablement ja ha imprès la secció 4. Cal confirmar-ho abans de repetir-la. El perfil de la taula és el de les seccions 4 i 5. Per a la popa i les tapes 1 a 4 s’han activat suports només des de la placa.
 
 Hem reconstruït el perfil a partir dels [ajustos que en Matias va documentar per a la proa i la secció 3](https://github.com/matiascarandell/TFM_Ivan_ASV/blob/22c9d1f980ccf37f16f9d1a2ed2a642335319cdb/docs/context-projecte.md#impressió-del-casc-amb-petg). No disposàvem dels projectes originals. En tornar a laminar la secció 3, Bambu Studio ha estimat 7 h 17 min i 202 g, com al registre d'en Matias.
 
